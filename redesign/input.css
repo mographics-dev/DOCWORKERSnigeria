@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand */
+  --color-primary: #026bb7;
+  --color-primary-dark: #014e87;
+  --color-accent: #31bcea;
+
+  /* Neutrals */
+  --color-surface: #f8f9fa;
+  --color-card: #fafafa;
+  --color-card-alt: #f1f1f1;
+
+  /* Type */
+  --font-display: "Montserrat", Helvetica, Arial, sans-serif;
+  --font-sans: "Montserrat", Helvetica, Arial, sans-serif;
+
+  /* Radius */
+  --radius-pill: 25px;
+  --radius-container: 12px;
+  --radius-card: 10px;
+  --radius-thumb: 8px;
+
+  /* Shadow */
+  --shadow-card: 0 4px 8px rgba(0, 0, 0, 0.2);
+  --shadow-dropdown: 0 8px 16px rgba(0, 0, 0, 0.2);
+  --shadow-brand: 0 6px 20px rgba(2, 107, 183, 0.25);
+  --shadow-brand-lg: 0 2px 10px rgba(2, 107, 183, 0.35);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Off-canvas mobile menu: translate rather than display:none so it's always
+   laid out (no reflow when it opens) and animates smoothly. */
+#mobile-menu {
+  transform: translateX(100%);
+  transition: transform 0.25s ease;
+}
+
+#mobile-menu.is-open {
+  transform: translateX(0);
+}
+
+/* Executives dropdown: rely on visibility/opacity instead of display so the
+   toggle never triggers a layout shift in the nav bar itself. */
+#executives-dropdown {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+}
+
+#executives-dropdown.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Thumbnail strips (Gallery / Videos) */
+.thumbstrip {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-accent) var(--color-card-alt);
+}
+
+.thumbstrip::-webkit-scrollbar {
+  height: 6px;
+}
+
+.thumbstrip::-webkit-scrollbar-track {
+  background: var(--color-card-alt);
+  border-radius: 10px;
+}
+
+.thumbstrip::-webkit-scrollbar-thumb {
+  background-color: var(--color-accent);
+  border-radius: 10px;
+}
+
+.thumb-title {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+}
+
+.carousel-track {
+  transition: transform 0.35s ease;
+}
+
+.district-avatar {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+}
+
+.thumb.is-active {
+  border-color: var(--color-accent);
+  opacity: 1;
+  box-shadow: var(--shadow-brand-lg);
+}
+
+.indicator-dot {
+  background-color: rgba(112, 112, 112, 0.27);
+}
+
+.indicator-dot.is-active {
+  background-color: var(--color-accent);
+}

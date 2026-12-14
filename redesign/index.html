@@ -1,0 +1,1504 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dockworkers Branch (Nigeria)</title>
+  <meta name="description" content="Dockworkers Branch (Nigeria) — Maritime Workers Union of Nigeria (MWUN). Protecting the interest of Dockworkers across Nigeria.">
+  <meta name="author" content="Dockworkers Branch (Nigeria)">
+  <link rel="icon" href="assets/images/brand/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-surface text-gray-800 antialiased">
+
+  <!-- Utility bar -->
+  <div class="w-full bg-white">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 md:px-8">
+      <a href="#home" class="shrink-0">
+        <img src="assets/images/brand/logo.png" alt="Dockworkers Branch (Nigeria)" class="h-10 w-auto md:h-12" width="200" height="60">
+      </a>
+
+      <div class="hidden max-w-md flex-1 items-center rounded-pill border-2 border-accent px-4 py-2 md:mx-8 md:flex">
+        <input type="text" placeholder="Search" class="w-full bg-transparent text-sm outline-none placeholder:text-gray-400">
+        <button type="submit" class="text-accent" aria-label="Search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>
+        </button>
+      </div>
+
+      <nav class="hidden items-center gap-1 text-sm font-semibold md:flex">
+        <a href="#contact" class="rounded-pill px-4 py-2 text-primary transition hover:bg-primary hover:text-white">Complaints/Enquiries</a>
+        <a href="#districts" class="rounded-pill px-4 py-2 text-primary transition hover:bg-primary hover:text-white">Districts</a>
+        <a href="#direction" class="rounded-pill px-4 py-2 text-primary transition hover:bg-primary hover:text-white">Direction</a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="mobile-search-toggle" type="button" class="rounded-full p-2 text-primary" aria-label="Toggle search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>
+        </button>
+        <button id="mobile-menu-open" type="button" class="rounded-full p-2 text-2xl leading-none text-primary" aria-label="Open menu">&#9776;</button>
+      </div>
+    </div>
+    <div id="mobile-search-box" class="hidden border-t border-gray-100 px-4 py-3 md:hidden">
+      <input type="text" placeholder="Search" class="w-full rounded-pill border-2 border-accent px-4 py-2 text-sm outline-none">
+    </div>
+  </div>
+
+  <!-- Primary nav -->
+  <nav class="sticky top-0 z-20 hidden bg-primary md:block">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 text-sm font-semibold text-white lg:px-8 lg:text-[15px]">
+      <a href="#home" class="transition hover:text-accent">Home</a>
+      <a href="#news" class="transition hover:text-accent">News &amp; Events</a>
+      <div class="relative">
+        <button id="executives-toggle" type="button" aria-expanded="false" class="flex items-center gap-1 transition hover:text-accent">
+          Executives
+          <svg width="10" height="10" viewBox="0 0 16 16" fill="currentColor" class="mt-0.5"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+        </button>
+        <div id="executives-dropdown" class="absolute left-1/2 top-full z-30 mt-2 w-48 -translate-x-1/2 rounded-card bg-primary-dark p-2 text-white shadow-dropdown">
+          <a href="#executives" class="block rounded-thumb px-3 py-2 text-sm hover:bg-primary">Current Executives</a>
+          <a href="../pastexecutives.html" class="block rounded-thumb px-3 py-2 text-sm hover:bg-primary">Past Executives</a>
+        </div>
+      </div>
+      <a href="#gallery" class="transition hover:text-accent">Gallery</a>
+      <a href="#videos" class="transition hover:text-accent">Videos</a>
+      <a href="#staff" class="transition hover:text-accent">Staff</a>
+      <a href="#about" class="transition hover:text-accent">About Us</a>
+      <a href="#documents" class="transition hover:text-accent">C.B.A.</a>
+      <a href="#contact" class="transition hover:text-accent">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="relative w-full overflow-hidden bg-black">
+    <video autoplay loop muted playsinline preload="metadata" poster="assets/images/hero/wallpaper.jpg" class="absolute inset-0 h-full w-full object-cover">
+      <source src="assets/video/video1.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-black/45"></div>
+
+    <div class="relative flex min-h-[420px] flex-col md:min-h-[480px] lg:min-h-[640px]">
+      <div class="relative flex flex-1 flex-col items-start justify-center px-6 text-left md:px-16 lg:px-24">
+        <p class="font-display max-w-3xl text-3xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+          Protecting the interest of Dockworkers across Nigeria
+        </p>
+        <a href="#about" class="mt-8 rounded-pill bg-primary px-8 py-3 text-sm font-semibold text-white shadow-brand transition hover:bg-primary-dark">
+          Who are We
+        </a>
+      </div>
+
+      <img id="hero-badge" src="assets/images/hero/justice.png" alt="" class="absolute bottom-[2vw] right-[2vw] h-auto w-[22vw] max-w-[170px] min-w-[90px]" style="width: 13vw; max-width: 120px; min-width: 64px;" width="238" height="349" loading="lazy">
+    </div>
+  </header>
+
+  <!-- Presidents carousel -->
+  <section id="presidents" class="bg-surface py-14 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Past &amp; Present Presidents</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+
+      <div class="relative">
+        <div id="presidents-track" class="carousel-track flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2">
+                    <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/pre5.jpg" alt="EMERITUS UZOIJE UKAUMUNNA" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">EMERITUS UZOIJE UKAUMUNNA</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President General MWUN (1996 - 2000)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/irabor.jpg" alt="EMERITUS ONIKOLEASE IRABOR" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">EMERITUS ONIKOLEASE IRABOR</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President General MWUN (2001 - 2009)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/img-20210912-wa0027-copy.jpg" alt="EMERITUS TONY NTED EMMANUEL" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">EMERITUS TONY NTED EMMANUEL</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President General MWUN (2009 - 2017)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/francis-bunuabi.jpg" alt="COMRADE FRANCIS BUNU ABI" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE FRANCIS BUNU ABI</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President General MWUN</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/akeem-agboola.jpg" alt="COMRADE AKEEM BOLAJI AGBOOLA" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE AKEEM BOLAJI AGBOOLA</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/pre2.jpg" alt="COMRADE TAJUDEEN IBRAHIM OHIZE" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE TAJUDEEN IBRAHIM OHIZE</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN (2017 - 2025)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/pre3.jpg" alt="COMRADE ADEWALE ADEYANJU" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE ADEWALE ADEYANJU</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN (2009 - 2017)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/img-20210912-wa0030-copy.jpg" alt="COMRADE TONY NTED EMMANUEL" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE TONY NTED EMMANUEL</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN (2000 - 2009)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/pre4.jpg" alt="COMRADE SUNDAY PRINCE PEPPLE" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE SUNDAY PRINCE PEPPLE</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN (1996 - 2000)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/pre5.jpg" alt="COMRADE UZOIJE UKAUMUNNA" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE UZOIJE UKAUMUNNA</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN (1992 - 1996)</p>
+          </div>
+          <div class="w-1/2 flex-none snap-start px-3 text-center sm:w-1/3 md:w-1/4">
+            <div class="mx-auto aspect-square w-32 overflow-hidden rounded-full border-4 border-primary md:w-36">
+              <img src="assets/images/presidents/pre6.jpg" alt="COMRADE JOSHUA OGUNLEYE" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <h3 class="font-display mt-4 text-sm font-semibold text-gray-900">COMRADE JOSHUA OGUNLEYE</h3>
+            <p class="mt-1 text-xs italic text-gray-500">President Dockworkers Branch MWUN (1978 - 1991)</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-6 flex items-center justify-center gap-8">
+        <button id="presidents-prev" type="button" aria-label="Previous presidents" class="flex items-center justify-center text-primary transition hover:text-primary-dark">
+          <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg>
+        </button>
+        <button id="presidents-next" type="button" aria-label="Next presidents" class="flex items-center justify-center text-primary transition hover:text-primary-dark">
+          <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- News & Events -->
+  <section id="news" class="bg-white py-14 md:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">News &amp; Events</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+    </div>
+
+    <div class="bg-primary py-10 md:py-12">
+      <div class="mx-auto max-w-7xl px-4">
+        <div class="relative">
+          <div id="news-track" class="carousel-track flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2">
+            <article class="w-[85%] flex-none snap-start overflow-hidden rounded-card bg-white shadow-card transition hover:shadow-brand sm:w-[46%] lg:w-[24%]">
+              <div class="aspect-video overflow-hidden">
+                <img src="../news/images/news1.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+              </div>
+              <div class="p-4">
+                <p class="text-xs font-semibold text-accent">February 25, 2021</p>
+                <h3 class="font-display mt-1 text-base font-semibold leading-snug text-gray-900">NPA Begins Payment of Disengaged Dockworkers Benefits</h3>
+                <a href="../news1.html" class="mt-3 inline-block text-sm font-semibold text-primary hover:underline">Read more &rarr;</a>
+              </div>
+            </article>
+            <article class="w-[85%] flex-none snap-start overflow-hidden rounded-card bg-white shadow-card transition hover:shadow-brand sm:w-[46%] lg:w-[24%]">
+              <div class="aspect-video overflow-hidden">
+                <img src="../news/images/news2.png" alt="" class="h-full w-full object-cover" loading="lazy">
+              </div>
+              <div class="p-4">
+                <p class="text-xs font-semibold text-accent">February 25, 2021</p>
+                <h3 class="font-display mt-1 text-base font-semibold leading-snug text-gray-900">Maritime Workers Union of Nigeria speak to NPA for dock workers</h3>
+                <a href="../news2.html" class="mt-3 inline-block text-sm font-semibold text-primary hover:underline">Read more &rarr;</a>
+              </div>
+            </article>
+            <article class="w-[85%] flex-none snap-start overflow-hidden rounded-card bg-white shadow-card transition hover:shadow-brand sm:w-[46%] lg:w-[24%]">
+              <div class="aspect-video overflow-hidden">
+                <img src="../news/images/news3.png" alt="" class="h-full w-full object-cover" loading="lazy">
+              </div>
+              <div class="p-4">
+                <p class="text-xs font-semibold text-accent">February 25, 2021</p>
+                <h3 class="font-display mt-1 text-base font-semibold leading-snug text-gray-900">Dockworkers pledge to sustain industrial peace in ports</h3>
+                <a href="../news3.html" class="mt-3 inline-block text-sm font-semibold text-primary hover:underline">Read more &rarr;</a>
+              </div>
+            </article>
+            <article class="w-[85%] flex-none snap-start overflow-hidden rounded-card bg-white shadow-card transition hover:shadow-brand sm:w-[46%] lg:w-[24%]">
+              <div class="aspect-video overflow-hidden">
+                <img src="../news/images/news6.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+              </div>
+              <div class="p-4">
+                <p class="text-xs font-semibold text-accent">November 11, 2021</p>
+                <h3 class="font-display mt-1 text-base font-semibold leading-snug text-gray-900">Union Kicks as NDLEA detains 17 Dockworkers</h3>
+                <a href="../news6.html" class="mt-3 inline-block text-sm font-semibold text-primary hover:underline">Read more &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <button id="news-prev" type="button" aria-label="Previous news" class="absolute left-0 top-1/2 hidden -translate-x-4 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 p-2 text-primary transition hover:bg-white md:flex">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg>
+          </button>
+          <button id="news-next" type="button" aria-label="Next news" class="absolute right-0 top-1/2 hidden -translate-y-1/2 translate-x-4 items-center justify-center rounded-full bg-white/90 p-2 text-primary transition hover:bg-white md:flex">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="mx-auto mt-8 max-w-7xl px-4 text-center">
+      <a href="../news.html" class="inline-flex rounded-pill bg-primary px-6 py-3 text-sm font-semibold text-white transition hover:bg-primary-dark">View all news &amp; events &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Executives -->
+  <section id="executives" class="bg-surface py-14 md:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Executives</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+
+      <div class="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4">
+                <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-president.jpg" alt="Comrade Akeem Bolaji Agboola" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Akeem Bolaji Agboola</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Dockworkers Branch President</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-vice-president.jpg" alt="Comrade Bestman Biokpo" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Bestman Biokpo</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Vice-President Dockworkers Branch</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-general-secretary.jpg" alt="Comrade Adele Matthew" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Adele Matthew</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">General Secretary</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-treasurer.jpg" alt="Comrade Wole Adetunmi" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Wole Adetunmi</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Dockworkers Branch Treasurer</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-trustee1.jpg" alt="Comrade Sharafa Oguntoyinbo" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Sharafa Oguntoyinbo</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Trustee 1</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-trustee2.jpg" alt="Comrade Augustine Okpas" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Augustine Okpas</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Trustee 2(II)</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-financial-secretary.jpg" alt="Comrade Wasiu Olarenwaju" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Wasiu Olarenwaju</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Financial Secretary</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-auditor1.jpg" alt="Comrade Isah Ahmed" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Isah Ahmed</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Auditor 1</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-auditor2.jpg" alt="Comrade Tunde Balogun" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Tunde Balogun</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Auditor 2(II)</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-orgsec1.jpg" alt="Comrade Hakeem Ekundayo" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Hakeem Ekundayo</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Organising Sec/AGS</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-orgsec2.jpg" alt="Comrade Lee Asagba" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Lee Asagba</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Organising Sec/AGS</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-orgsec3.jpg" alt="Comrade Osagie Moses" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Osagie Moses</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Organising Sec/AGS</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/comrade-joseph-odomene-organising-sec-dockworkers-branch.jpg" alt="Comrade Joseph Odomene" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Joseph Odomene</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">Organising Sec/AGS</p>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-card border border-gray-200 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img src="assets/images/executives/exec-sfm.jpg" alt="Comrade Augustina Okeiwu" class="h-full w-full object-cover" loading="lazy">
+          </div>
+          <div class="bg-gray-100 p-3 text-left">
+            <h3 class="font-display text-sm font-semibold text-gray-900">Comrade Augustina Okeiwu</h3>
+            <p class="mt-0.5 text-xs italic text-gray-500">SFM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../pastexecutives.html" class="inline-block rounded-pill bg-primary px-8 py-3 text-sm font-semibold text-white shadow-brand transition hover:bg-primary-dark">Past Executives</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Staff -->
+  <section id="staff" class="bg-white py-14 md:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Staff</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+    </div>
+
+    <div class="bg-primary py-10 md:py-14">
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="relative">
+          <div id="staff-track" class="carousel-track flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-2">
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/thelma-christopher.jpg" alt="Com. Thelma Timipere Christopher" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Thelma Timipere Christopher</h3>
+                <p class="text-xs text-white/80">Clerical Staff</p>
+              </div>
+            </div>
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/austine-aghogho.jpg" alt="Com. Austine Ikporere Aghogho" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Austine Ikporere Aghogho</h3>
+                <p class="text-xs text-white/80">P.A. to the President / I.T Consultant</p>
+              </div>
+            </div>
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/rotimi-olutola.jpg" alt="Com. Rotimi Adesombo Olutola" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Rotimi Adesombo Olutola</h3>
+                <p class="text-xs text-white/80">Computer Operator</p>
+              </div>
+            </div>
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/sulimon-lukumon.jpg" alt="Com. Sulimon Lukumon" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Sulimon Lukumon</h3>
+              </div>
+            </div>
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/yunusa-joseph.jpg" alt="Com. Yunusa Joseph" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Yunusa Joseph</h3>
+              </div>
+            </div>
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/barnabas-ogangwu.jpg" alt="Com. Barnabas Ogangwu" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Barnabas Ogangwu</h3>
+              </div>
+            </div>
+            <div class="group relative aspect-[3/4] w-1/2 flex-none snap-start overflow-hidden rounded-card sm:w-1/3 lg:w-1/4">
+              <img src="assets/images/staff/tommy-briggs.jpg" alt="Com. Tommy Briggs" class="h-full w-full object-cover" loading="lazy">
+              <div class="thumb-title absolute inset-x-0 bottom-0 p-3 opacity-0 transition duration-300 group-hover:opacity-100">
+                <h3 class="text-sm font-semibold text-white">Com. Tommy Briggs</h3>
+              </div>
+            </div>
+          </div>
+
+          <button id="staff-prev" type="button" aria-label="Previous staff" class="absolute left-0 top-1/2 flex -translate-x-4 -translate-y-1/2 items-center justify-center rounded-full bg-white p-2 text-primary shadow-card transition hover:bg-accent hover:text-white">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg>
+          </button>
+          <button id="staff-next" type="button" aria-label="Next staff" class="absolute right-0 top-1/2 flex -translate-y-1/2 translate-x-4 items-center justify-center rounded-full bg-white p-2 text-primary shadow-card transition hover:bg-accent hover:text-white">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+          </button>
+        </div>
+
+        <div id="staff-indicators" class="mt-6 flex items-center justify-center gap-2">
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+          <span class="indicator-dot h-2 w-2 rounded-full"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="bg-surface py-14 md:py-20">
+    <div class="mx-auto max-w-4xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Gallery</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+
+      <div class="relative">
+        <div id="gallery-track" class="carousel-track flex snap-x snap-mandatory gap-0 overflow-x-auto scroll-smooth rounded-card">
+                      <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0007.jpg" alt="Dockworkers Branch gallery photo 1" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0008.jpg" alt="Dockworkers Branch gallery photo 2" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0009.jpg" alt="Dockworkers Branch gallery photo 3" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0010.jpg" alt="Dockworkers Branch gallery photo 4" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0012.jpg" alt="Dockworkers Branch gallery photo 5" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0013.jpg" alt="Dockworkers Branch gallery photo 6" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0014.jpg" alt="Dockworkers Branch gallery photo 7" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0015.jpg" alt="Dockworkers Branch gallery photo 8" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0019.jpg" alt="Dockworkers Branch gallery photo 9" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0020.jpg" alt="Dockworkers Branch gallery photo 10" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0021.jpg" alt="Dockworkers Branch gallery photo 11" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0022.jpg" alt="Dockworkers Branch gallery photo 12" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0023.jpg" alt="Dockworkers Branch gallery photo 13" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0024.jpg" alt="Dockworkers Branch gallery photo 14" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0025.jpg" alt="Dockworkers Branch gallery photo 15" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0032.jpg" alt="Dockworkers Branch gallery photo 16" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210912-wa0033.jpg" alt="Dockworkers Branch gallery photo 17" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210913-wa0008.jpg" alt="Dockworkers Branch gallery photo 18" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210913-wa0009.jpg" alt="Dockworkers Branch gallery photo 19" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210915-wa0004.jpg" alt="Dockworkers Branch gallery photo 20" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210915-wa0005.jpg" alt="Dockworkers Branch gallery photo 21" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0016.jpg" alt="Dockworkers Branch gallery photo 22" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0017.jpg" alt="Dockworkers Branch gallery photo 23" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0018.jpg" alt="Dockworkers Branch gallery photo 24" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0019.jpg" alt="Dockworkers Branch gallery photo 25" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0027.jpg" alt="Dockworkers Branch gallery photo 26" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0028.jpg" alt="Dockworkers Branch gallery photo 27" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0029.jpg" alt="Dockworkers Branch gallery photo 28" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210916-wa0031.jpg" alt="Dockworkers Branch gallery photo 29" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210918-wa0000.jpg" alt="Dockworkers Branch gallery photo 30" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210918-wa0001.jpg" alt="Dockworkers Branch gallery photo 31" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210918-wa0002.jpg" alt="Dockworkers Branch gallery photo 32" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210920-wa0001.jpg" alt="Dockworkers Branch gallery photo 33" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210920-wa0003.jpg" alt="Dockworkers Branch gallery photo 34" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0022.jpg" alt="Dockworkers Branch gallery photo 35" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0023.jpg" alt="Dockworkers Branch gallery photo 36" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0024.jpg" alt="Dockworkers Branch gallery photo 37" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0025.jpg" alt="Dockworkers Branch gallery photo 38" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0026.jpg" alt="Dockworkers Branch gallery photo 39" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0027.jpg" alt="Dockworkers Branch gallery photo 40" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0028.jpg" alt="Dockworkers Branch gallery photo 41" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0029.jpg" alt="Dockworkers Branch gallery photo 42" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0030.jpg" alt="Dockworkers Branch gallery photo 43" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0031.jpg" alt="Dockworkers Branch gallery photo 44" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0032.jpg" alt="Dockworkers Branch gallery photo 45" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0033.jpg" alt="Dockworkers Branch gallery photo 46" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0034.jpg" alt="Dockworkers Branch gallery photo 47" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0035.jpg" alt="Dockworkers Branch gallery photo 48" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/img-20210921-wa0036.jpg" alt="Dockworkers Branch gallery photo 49" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-05at03-55-42.jpg" alt="Dockworkers Branch gallery photo 50" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-05at03-55-421.jpg" alt="Dockworkers Branch gallery photo 51" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-37.jpg" alt="Dockworkers Branch gallery photo 52" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-371.jpg" alt="Dockworkers Branch gallery photo 53" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-381.jpg" alt="Dockworkers Branch gallery photo 54" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-39.jpg" alt="Dockworkers Branch gallery photo 55" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-391.jpg" alt="Dockworkers Branch gallery photo 56" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-392.jpg" alt="Dockworkers Branch gallery photo 57" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-393.jpg" alt="Dockworkers Branch gallery photo 58" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-40.jpg" alt="Dockworkers Branch gallery photo 59" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-401.jpg" alt="Dockworkers Branch gallery photo 60" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-07.jpg" alt="Dockworkers Branch gallery photo 61" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-08.jpg" alt="Dockworkers Branch gallery photo 62" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-081.jpg" alt="Dockworkers Branch gallery photo 63" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-09.jpg" alt="Dockworkers Branch gallery photo 64" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-091.jpg" alt="Dockworkers Branch gallery photo 65" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-092.jpg" alt="Dockworkers Branch gallery photo 66" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-093.jpg" alt="Dockworkers Branch gallery photo 67" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-10.jpg" alt="Dockworkers Branch gallery photo 68" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-101.jpg" alt="Dockworkers Branch gallery photo 69" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-102.jpg" alt="Dockworkers Branch gallery photo 70" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-103.jpg" alt="Dockworkers Branch gallery photo 71" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-104.jpg" alt="Dockworkers Branch gallery photo 72" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-11.jpg" alt="Dockworkers Branch gallery photo 73" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-111.jpg" alt="Dockworkers Branch gallery photo 74" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-112.jpg" alt="Dockworkers Branch gallery photo 75" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-113.jpg" alt="Dockworkers Branch gallery photo 76" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-13.jpg" alt="Dockworkers Branch gallery photo 77" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-131.jpg" alt="Dockworkers Branch gallery photo 78" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-132.jpg" alt="Dockworkers Branch gallery photo 79" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-14.jpg" alt="Dockworkers Branch gallery photo 80" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-141.jpg" alt="Dockworkers Branch gallery photo 81" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-142.jpg" alt="Dockworkers Branch gallery photo 82" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-143.jpg" alt="Dockworkers Branch gallery photo 83" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-144.jpg" alt="Dockworkers Branch gallery photo 84" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-145.jpg" alt="Dockworkers Branch gallery photo 85" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-15.jpg" alt="Dockworkers Branch gallery photo 86" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-16.jpg" alt="Dockworkers Branch gallery photo 87" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-161.jpg" alt="Dockworkers Branch gallery photo 88" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-162.jpg" alt="Dockworkers Branch gallery photo 89" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-17.jpg" alt="Dockworkers Branch gallery photo 90" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-171.jpg" alt="Dockworkers Branch gallery photo 91" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-172.jpg" alt="Dockworkers Branch gallery photo 92" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+            <div class="w-full flex-none snap-start">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-173.jpg" alt="Dockworkers Branch gallery photo 93" class="aspect-video w-full rounded-card object-cover shadow-brand" loading="lazy">
+            </div>
+        </div>
+
+        <button id="gallery-prev" type="button" aria-label="Previous photo" class="absolute left-3 top-1/2 flex -translate-y-1/2 items-center justify-center rounded-full bg-black/35 p-2 text-white transition hover:bg-black/60">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg>
+        </button>
+        <button id="gallery-next" type="button" aria-label="Next photo" class="absolute right-3 top-1/2 flex -translate-y-1/2 items-center justify-center rounded-full bg-black/35 p-2 text-white transition hover:bg-black/60">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+        </button>
+      </div>
+
+      <div id="gallery-thumbstrip" class="thumbstrip mt-4 flex gap-2.5 overflow-x-auto pb-2">
+                    <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 1">
+              <img src="assets/images/gallery/img-20210912-wa0007.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 2">
+              <img src="assets/images/gallery/img-20210912-wa0008.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 3">
+              <img src="assets/images/gallery/img-20210912-wa0009.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 4">
+              <img src="assets/images/gallery/img-20210912-wa0010.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 5">
+              <img src="assets/images/gallery/img-20210912-wa0012.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 6">
+              <img src="assets/images/gallery/img-20210912-wa0013.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 7">
+              <img src="assets/images/gallery/img-20210912-wa0014.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 8">
+              <img src="assets/images/gallery/img-20210912-wa0015.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 9">
+              <img src="assets/images/gallery/img-20210912-wa0019.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 10">
+              <img src="assets/images/gallery/img-20210912-wa0020.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 11">
+              <img src="assets/images/gallery/img-20210912-wa0021.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 12">
+              <img src="assets/images/gallery/img-20210912-wa0022.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 13">
+              <img src="assets/images/gallery/img-20210912-wa0023.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 14">
+              <img src="assets/images/gallery/img-20210912-wa0024.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 15">
+              <img src="assets/images/gallery/img-20210912-wa0025.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 16">
+              <img src="assets/images/gallery/img-20210912-wa0032.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 17">
+              <img src="assets/images/gallery/img-20210912-wa0033.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 18">
+              <img src="assets/images/gallery/img-20210913-wa0008.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 19">
+              <img src="assets/images/gallery/img-20210913-wa0009.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 20">
+              <img src="assets/images/gallery/img-20210915-wa0004.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 21">
+              <img src="assets/images/gallery/img-20210915-wa0005.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 22">
+              <img src="assets/images/gallery/img-20210916-wa0016.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 23">
+              <img src="assets/images/gallery/img-20210916-wa0017.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 24">
+              <img src="assets/images/gallery/img-20210916-wa0018.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 25">
+              <img src="assets/images/gallery/img-20210916-wa0019.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 26">
+              <img src="assets/images/gallery/img-20210916-wa0027.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 27">
+              <img src="assets/images/gallery/img-20210916-wa0028.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 28">
+              <img src="assets/images/gallery/img-20210916-wa0029.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 29">
+              <img src="assets/images/gallery/img-20210916-wa0031.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 30">
+              <img src="assets/images/gallery/img-20210918-wa0000.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 31">
+              <img src="assets/images/gallery/img-20210918-wa0001.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 32">
+              <img src="assets/images/gallery/img-20210918-wa0002.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 33">
+              <img src="assets/images/gallery/img-20210920-wa0001.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 34">
+              <img src="assets/images/gallery/img-20210920-wa0003.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 35">
+              <img src="assets/images/gallery/img-20210921-wa0022.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 36">
+              <img src="assets/images/gallery/img-20210921-wa0023.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 37">
+              <img src="assets/images/gallery/img-20210921-wa0024.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 38">
+              <img src="assets/images/gallery/img-20210921-wa0025.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 39">
+              <img src="assets/images/gallery/img-20210921-wa0026.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 40">
+              <img src="assets/images/gallery/img-20210921-wa0027.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 41">
+              <img src="assets/images/gallery/img-20210921-wa0028.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 42">
+              <img src="assets/images/gallery/img-20210921-wa0029.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 43">
+              <img src="assets/images/gallery/img-20210921-wa0030.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 44">
+              <img src="assets/images/gallery/img-20210921-wa0031.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 45">
+              <img src="assets/images/gallery/img-20210921-wa0032.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 46">
+              <img src="assets/images/gallery/img-20210921-wa0033.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 47">
+              <img src="assets/images/gallery/img-20210921-wa0034.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 48">
+              <img src="assets/images/gallery/img-20210921-wa0035.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 49">
+              <img src="assets/images/gallery/img-20210921-wa0036.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 50">
+              <img src="assets/images/gallery/whatsappimage2021-10-05at03-55-42.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 51">
+              <img src="assets/images/gallery/whatsappimage2021-10-05at03-55-421.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 52">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-37.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 53">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-371.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 54">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-381.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 55">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-39.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 56">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-391.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 57">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-392.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 58">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-393.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 59">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-40.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 60">
+              <img src="assets/images/gallery/whatsappimage2021-10-06at14-06-401.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 61">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-07.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 62">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-08.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 63">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-081.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 64">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-09.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 65">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-091.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 66">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-092.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 67">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-093.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 68">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-10.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 69">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-101.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 70">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-102.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 71">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-103.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 72">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-104.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 73">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-11.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 74">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-111.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 75">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-112.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 76">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-113.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 77">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-13.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 78">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-131.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 79">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-132.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 80">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-14.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 81">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-141.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 82">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-142.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 83">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-143.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 84">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-144.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 85">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-145.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 86">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-15.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 87">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-16.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 88">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-161.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 89">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-162.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 90">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-17.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 91">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-171.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 92">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-172.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+            <button type="button" class="thumb aspect-video w-[150px] flex-none overflow-hidden rounded-thumb border-2 border-transparent opacity-75 transition hover:opacity-100" aria-label="Show gallery photo 93">
+              <img src="assets/images/gallery/whatsappimage2026-07-28at18-36-173.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+            </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section id="videos" class="bg-white py-14 md:py-20">
+    <div class="mx-auto max-w-4xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Videos</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+
+      <div class="relative">
+        <div id="video-track" class="carousel-track flex snap-x snap-mandatory gap-0 overflow-x-auto scroll-smooth"></div>
+
+        <button id="video-prev" type="button" aria-label="Previous video" class="absolute left-3 top-1/2 flex -translate-y-1/2 items-center justify-center rounded-full bg-black/35 p-2 text-white transition hover:bg-black/60">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/></svg>
+        </button>
+        <button id="video-next" type="button" aria-label="Next video" class="absolute right-3 top-1/2 flex -translate-y-1/2 items-center justify-center rounded-full bg-black/35 p-2 text-white transition hover:bg-black/60">
+          <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+        </button>
+      </div>
+
+      <div id="video-thumbstrip" class="thumbstrip mt-4 flex gap-2.5 overflow-x-auto pb-2"></div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="bg-surface py-14 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">About Us</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+
+      <div class="grid grid-cols-1 gap-10 md:grid-cols-2 md:items-center md:gap-16">
+        <div class="relative mx-auto w-full max-w-sm pb-10 pr-10 md:max-w-none">
+          <img src="assets/images/aboutus/main.jpg" alt="Dockworker at sea" class="aspect-[3/4] w-full rounded-card object-cover shadow-card" loading="lazy">
+          <img src="assets/images/aboutus/overlay.jpg" alt="Dockworkers Branch team" class="absolute bottom-0 right-0 aspect-square w-2/5 rounded-card border-4 border-white object-cover shadow-brand" loading="lazy">
+        </div>
+
+        <div class="rounded-card bg-gray-100 p-8 md:p-10">
+          <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Who are we</p>
+          <p class="mt-2 text-sm leading-relaxed text-gray-700">Dockworkers Nigeria is under the Maritime Workers Union of Nigeria (MWUN). It is a body that protects the interest of Dockworkers across Nigeria.</p>
+
+          <p class="mt-6 text-xs font-bold uppercase tracking-widest text-gray-500">Our Mission</p>
+          <p class="mt-2 text-sm leading-relaxed text-gray-700">To provide protection for dockworkers.</p>
+
+          <p class="mt-6 text-xs font-bold uppercase tracking-widest text-gray-500">Our Vision</p>
+          <p class="mt-2 text-sm leading-relaxed text-gray-700">To make sure all dockworkers are impactful.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C.B.A. / Documents -->
+  <section id="documents" class="bg-white py-14 md:py-20">
+    <div class="mx-auto max-w-3xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">C.B.A. (Collective Bargaining Agreement)</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+
+      <ul class="divide-y divide-gray-200 overflow-hidden rounded-card bg-card shadow-card">
+        <li class="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+          <span class="font-semibold text-gray-800">Collective Bargaining Agreement 2020&ndash;2023</span>
+          <span class="flex gap-2 text-sm font-semibold">
+            <a class="rounded-pill bg-primary px-4 py-1.5 text-white transition hover:bg-primary-dark" target="_blank" rel="noopener" href="https://drive.google.com/viewerng/viewer?embedded=true&amp;url=https://dockworkersnigeria.org.ng/documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202020-2023.pdf">View</a>
+            <a class="rounded-pill border-2 border-primary px-4 py-1.5 text-primary transition hover:bg-primary hover:text-white" href="../documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202020-2023.pdf" target="_blank">Download</a>
+          </span>
+        </li>
+        <li class="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+          <span class="font-semibold text-gray-800">Collective Bargaining Agreement 2019</span>
+          <span class="flex gap-2 text-sm font-semibold">
+            <a class="rounded-pill bg-primary px-4 py-1.5 text-white transition hover:bg-primary-dark" target="_blank" rel="noopener" href="https://drive.google.com/viewerng/viewer?embedded=true&amp;url=https://dockworkersnigeria.org.ng/documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202019.pdf">View</a>
+            <a class="rounded-pill border-2 border-primary px-4 py-1.5 text-primary transition hover:bg-primary hover:text-white" href="../documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202019.pdf" target="_blank">Download</a>
+          </span>
+        </li>
+        <li class="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+          <span class="font-semibold text-gray-800">Collective Bargaining Agreement 2016</span>
+          <span class="flex gap-2 text-sm font-semibold">
+            <a class="rounded-pill bg-primary px-4 py-1.5 text-white transition hover:bg-primary-dark" target="_blank" rel="noopener" href="https://drive.google.com/viewerng/viewer?embedded=true&amp;url=https://dockworkersnigeria.org.ng/documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202016.pdf">View</a>
+            <a class="rounded-pill border-2 border-primary px-4 py-1.5 text-primary transition hover:bg-primary hover:text-white" href="../documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202016.pdf" target="_blank">Download</a>
+          </span>
+        </li>
+        <li class="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+          <span class="font-semibold text-gray-800">Collective Bargaining Agreement 2011</span>
+          <span class="flex gap-2 text-sm font-semibold">
+            <a class="rounded-pill bg-primary px-4 py-1.5 text-white transition hover:bg-primary-dark" target="_blank" rel="noopener" href="https://drive.google.com/viewerng/viewer?embedded=true&amp;url=https://dockworkersnigeria.org.ng/documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202011.pdf">View</a>
+            <a class="rounded-pill border-2 border-primary px-4 py-1.5 text-primary transition hover:bg-primary hover:text-white" href="../documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202011.pdf" target="_blank">Download</a>
+          </span>
+        </li>
+        <li class="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+          <span class="font-semibold text-gray-800">Collective Bargaining Agreement 2008</span>
+          <span class="flex gap-2 text-sm font-semibold">
+            <a class="rounded-pill bg-primary px-4 py-1.5 text-white transition hover:bg-primary-dark" target="_blank" rel="noopener" href="https://drive.google.com/viewerng/viewer?embedded=true&amp;url=https://dockworkersnigeria.org.ng/documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202008.pdf">View</a>
+            <a class="rounded-pill border-2 border-primary px-4 py-1.5 text-primary transition hover:bg-primary hover:text-white" href="../documents/docs/COLLECTIVE%20BARGAINING%20AGREEMENT%202008.pdf" target="_blank">Download</a>
+          </span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Districts -->
+  <section id="districts" class="bg-surface py-14 md:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Districts</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+    </div>
+
+    <div class="bg-primary py-10 md:py-14">
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] md:items-start">
+        <div class="aspect-4/3 overflow-hidden rounded-card md:sticky md:top-24 md:aspect-auto md:h-[520px]">
+          <img src="assets/images/hero/wallpaper.jpg" alt="Dockworkers Branch office" class="h-full w-full object-cover" loading="lazy">
+        </div>
+        <div class="divide-y divide-white/20">
+                <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-apapa-district-1"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Apapa District 1</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-apapa-district-1" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Bolaji Akeem Agboola - Chairman</li><li>Com. Franklin Afeonkhai - Vice Chairman</li><li>Com. Momoh Yusuf - Secretary</li><li>Com. Sunday Osho - Asst. Secretary</li><li>Com. Kunle Bamimodu - Treasurer</li><li>Com. Emmanuel Olowokere - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-apapa-district-2"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Apapa District 2</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-apapa-district-2" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Moses Osagie - Chairman</li><li>Com. Jimi Ade Jamiu - Vice Chairman</li><li>Com. Shamusideen Alamu - Secretary</li><li>Com. Afeez Oyeniyi - Asst. Secretary</li><li>Com. Dauda Azeez - Treasurer</li><li>Com. Nichola Edoja - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-apapa-district-3"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Apapa District 3</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-apapa-district-3" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Tunde Balogun - Chairman</li><li>Com. Adlbazet Sodiq - Vice Chairman</li><li>Com. Adeyanju Akeem - Secretary</li><li>Com. Appolus Francis - Asst. Secretary</li><li>Com. Mustapha Mohammed - Treasurer</li><li>Com. Agbabiaka Olu - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-tincan-district-1"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Tincan District 1</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-tincan-district-1" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Sharafa Oguntoyinbo - Chairman</li><li>Com. Festus Adinnah - Vice Chairman</li><li>Com. Charles Oyetola - Secretary</li><li>Com. Kunle Ajetunmobi - Asst. Sec</li><li>Com. Lateef Salami - Treasurer</li><li>Com. Ibrahim Adeniji - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-tincan-district-2"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Tincan District 2</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-tincan-district-2" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Adetumi Oluwole Michael - Chairman</li><li>Com. Ali Zakare - Vice Chairman</li><li>Com. Fatai Olatunbosun - Secretary</li><li>Com. Solomon Keboh - Asst. Secretary</li><li>Com. Jide Olalikan - Treasurer</li><li>Com. Victor Adinye - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-roro-jetties-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Roro/Jetties District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-roro-jetties-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Wasiu Olarewaju - Chairman</li><li>Com. Seyi Oshisonye - Vice Chairman</li><li>Com. Clement Ebuluwa - Secretary</li><li>Com. Lucky Ahmed - Asst. Secretary</li><li>Com. Razak Momoh - Treasurer</li><li>Com. Matthew Akpobone - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-pool-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Pool District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-pool-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Mong James Egwu - Chairman</li><li>Com. Taiye T. Osarheme - Vice Chairman</li><li>Com. Abayomi Ogedengbe - Secretary</li><li>Com. Ganiyu Olajubu - Asst. Sec</li><li>Com. Akeem Ajayi - Treasurer</li><li>Com. Robinson U. Ozegbe - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-julius-berger-district-warri-port"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Julius Berger District Warri Port</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-julius-berger-district-warri-port" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Samson Pere - Chairman</li><li>Com. Edemayibo Iyormireju - Vice Chairman</li><li>Com. Kenneth Atagan - Secretary</li><li>Com. Jude Ebilabor - Asst. Sec</li><li>Com. Oruboh Edonmi - Treasurer</li><li>Com. Edwin Oghuthu - Organising Secretary</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-fot-onne-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>FOT Onne District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-fot-onne-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Bestman Biopo - Chairman</li><li>Com. Maxwell Mark - Vice Chairman</li><li>Com. Jackson Osarobey - Secretary</li><li>Com. Awalah Innocent - Asst. Sec</li><li>Com. Ibiama Bestman O. - Treasurer</li><li>Com. Alukun O. Adams - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-akwa-ibom-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Akwa Ibom District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-akwa-ibom-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Nkereuwen Okon - Chairman</li><li>Com. Emmanuel Sunday - Vice Chairman</li><li>Com. Okon Efiong - Secretary</li><li>Com. Michael Frank - Asst. Sec</li><li>Com. Ansa Bassey - Treasurer</li><li>Com. Jackson Akpan - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-port-harcourt-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Port Harcourt District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-port-harcourt-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Anthony Wilson Nwokocha - Chairman</li><li>Com. Gwuene Nkabono Chijioke - Vice Chairman</li><li>Com. Soye Dawa Perri - Secretary</li><li>Com. Tajudeen Adeleke Owolabi - Asst. Sec</li><li>Com. Tony Philips Meinkeme - Treasurer</li><li>Com. Amos K.C. Oyika - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-delta-ports-districts"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Delta Ports Districts</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-delta-ports-districts" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Edwin Duofa - Chairman</li><li>Com. Koma Gabriel - Vice Chairman</li><li>Com. Charles Avwata - Secretary</li><li>Com. Melvis Akuyatsemi - Asst. Sec</li><li>Com. Sunday Sedi - Treasurer</li><li>Com. Pius Biayeibo - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-calabar-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Calabar District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-calabar-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Lawrence Effiong James - Chairman</li><li>Com. Orok Bassey Orok - Vice Chairman</li><li>Com. Edet Maurice Essien - Secretary</li><li>Com. Bassey Assuquo Etim - Asst. Sec</li><li>Com. Sammuel Imoke Adaga - Treasurer</li><li>Com. Bassey Ekpenyong - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-flt-district-onne-port"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>FLT District Onne Port</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-flt-district-onne-port" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Peter Benjamin - Chairman</li><li>Com. Moses Aleru - Vice Chairman</li><li>Com. Friday Asilo Okereke - Secretary</li><li>Com. Yahaya Musa - Treasurer</li><li>Com. Asitonka Amagi - Asst. Sec</li><li>Com. Zorbari Nnodee - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-pool-central-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Pool Central District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-pool-central-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Jeremiah Igbikisika - Chairman</li><li>Com. John Ebobo - Vice Chairman</li><li>Com. Amoo Bobola - Secretary</li><li>Com. Aniete Akpan Ekwere - Asst. Sec</li><li>Com. Imoke Adaga Samuel - Treasurer</li><li>Com. Monday Harrison - Organiser</li></ul>
+          </div>
+        </div>
+        <div>
+          <button type="button" data-accordion-trigger aria-expanded="false" aria-controls="district-panel-intels-district"
+            class="flex w-full items-center justify-between gap-3 py-4 text-left font-semibold text-white transition hover:text-accent">
+            <span>Intels District</span>
+            <svg class="h-3 w-3 flex-none text-white/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8,10.7L1.6,5.3c-0.4-0.4-1-0.4-1.3,0c-0.4,0.4-0.4,0.9,0,1.3l7.2,6.1c0.1,0.1,0.4,0.2,0.6,0.2s0.4-0.1,0.6-0.2l7.1-6c0.4-0.4,0.4-0.9,0-1.3c-0.4-0.4-1-0.4-1.3,0L8,10.7z"/></svg>
+          </button>
+          <div id="district-panel-intels-district" class="hidden pb-5">
+            <ul class="grid grid-cols-1 gap-1.5 text-sm text-white/80 sm:grid-cols-2"><li>Com. Tunde Bolaji - Chairman</li><li>Com. Daniel Akpiri - Vice Chairman</li><li>Com. Friday Paul - Secretary</li><li>Com. Victor Ukandu - Treasurer</li><li>Com. Jeff Oteh - Organiser</li><li>Com. Nekabari Nwikaka - Organiser</li></ul>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-white py-14 md:py-20">
+    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 md:grid-cols-2 md:items-center">
+      <div>
+        <h2 class="font-display text-3xl font-bold text-gray-900 md:text-4xl">Contact Us</h2>
+        <div class="mt-2 mb-8 h-1 w-20 rounded-pill bg-accent"></div>
+        <form class="space-y-4">
+          <input type="text" required placeholder="Enter your Name" class="w-full rounded-thumb border border-gray-300 px-4 py-3 text-sm outline-none focus:border-accent">
+          <input type="email" required placeholder="Enter a valid email address" class="w-full rounded-thumb border border-gray-300 px-4 py-3 text-sm outline-none focus:border-accent">
+          <textarea required rows="4" placeholder="Enter your message" class="w-full rounded-thumb border border-gray-300 px-4 py-3 text-sm outline-none focus:border-accent"></textarea>
+          <button type="submit" class="rounded-pill border-2 border-primary px-8 py-3 text-sm font-semibold text-primary transition hover:bg-primary hover:text-white">Send Message</button>
+        </form>
+      </div>
+
+      <div class="relative aspect-4/3 overflow-hidden rounded-card shadow-card">
+        <img src="assets/images/contact/panel.jpg" alt="" class="h-full w-full object-cover" loading="lazy">
+        <div class="absolute inset-0 flex flex-col items-center justify-center bg-black/55 p-8 text-center text-white">
+          <h3 class="font-display text-2xl font-bold md:text-3xl">Do You want to make any Complaint or Enquiry?</h3>
+          <p class="mt-3 text-sm text-white/90">Use the form to fill in your message, we would get back to you as soon as possible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direction -->
+  <section id="direction" class="bg-surface py-14 md:py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <h2 class="font-display text-center text-3xl font-bold text-gray-900 md:text-4xl">Direction</h2>
+      <div class="mx-auto mt-2 mb-10 h-1 w-20 rounded-pill bg-accent"></div>
+      <div class="overflow-hidden rounded-card shadow-card">
+        <iframe
+          class="h-[400px] w-full md:h-[480px]"
+          src="https://maps.google.com/maps?q=Dockworkers%20Branch%20MWUN&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Dockworkers Branch MWUN location">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary py-14 text-white">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="grid grid-cols-1 gap-10 md:grid-cols-4">
+        <div>
+          <img src="assets/images/brand/logo-white.png" alt="Dockworkers Branch (Nigeria)" class="h-12 w-auto" width="160" height="48">
+          <a href="#direction" class="mt-4 block text-sm text-white/85 hover:text-accent">
+            Kirikiri Jetty Phase 1, Berger Cement Bus Stop, Apapa, Lagos.
+          </a>
+          <ul class="mt-4 space-y-1 text-sm text-white/85">
+            <li>Fax: 01-5804117</li>
+            <li>Tel: 07098119262</li>
+            <li><a href="mailto:info@dockworkersnigeria.org.ng" class="hover:text-accent">Email: info@dockworkersnigeria.org.ng</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display text-lg font-semibold">Quick Links</h4>
+          <ul class="mt-4 space-y-2 text-sm text-white/85">
+            <li><a href="#home" class="hover:text-accent">Home</a></li>
+            <li><a href="#news" class="hover:text-accent">News &amp; Events</a></li>
+            <li><a href="#executives" class="hover:text-accent">Executives</a></li>
+            <li><a href="#gallery" class="hover:text-accent">Gallery</a></li>
+            <li><a href="#staff" class="hover:text-accent">Staff</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display text-lg font-semibold">More</h4>
+          <ul class="mt-4 space-y-2 text-sm text-white/85">
+            <li><a href="#contact" class="hover:text-accent">Complaints/Enquiries</a></li>
+            <li><a href="#districts" class="hover:text-accent">Districts</a></li>
+            <li><a href="#documents" class="hover:text-accent">C.B.A.</a></li>
+            <li><a href="#direction" class="hover:text-accent">Direction</a></li>
+            <li><a href="#about" class="hover:text-accent">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display text-lg font-semibold">Follow Us</h4>
+          <div class="mt-4 flex gap-3">
+            <a href="#" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition hover:bg-accent">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.27.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.27.087 3.85.048 4.703.01 5.556 0 5.829 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 8 0zm0 1.442c2.136 0 2.389.007 3.233.046.78.035 1.203.166 1.485.276.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.276 1.485.039.843.047 1.096.047 3.232s-.008 2.389-.047 3.232c-.035.78-.166 1.204-.276 1.486a2.478 2.478 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.484.276-.843.039-1.096.047-3.233.047-2.137 0-2.39-.008-3.233-.047-.78-.035-1.203-.166-1.485-.276a2.477 2.477 0 0 1-.92-.598 2.478 2.478 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.039-.843-.046-1.096-.046-3.232s.007-2.39.046-3.233c.036-.78.166-1.203.276-1.485.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.843-.039 1.096-.046 3.233-.046zm0 8.775a2.217 2.217 0 1 1 0-4.434 2.217 2.217 0 0 1 0 4.434zM8 3.892a4.108 4.108 0 1 0 0 8.216 4.108 4.108 0 0 0 0-8.216zm5.23-.187a.96.96 0 1 1-1.92 0 .96.96 0 0 1 1.92 0z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition hover:bg-accent">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition hover:bg-accent">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951Z"/></svg>
+            </a>
+            <a href="tel:07098119262" aria-label="Phone" class="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 transition hover:bg-accent">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328Z"/></svg>
+            </a>
+          </div>
+          <a href="#contact" class="mt-6 inline-block rounded-pill bg-red-600 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-red-700">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t border-white/20 pt-6 text-center text-xs text-white/70">
+        &copy; Dockworkers Branch 2026. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile off-canvas menu -->
+  <div id="mobile-menu" class="fixed inset-y-0 right-0 z-50 flex w-full max-w-xs flex-col overflow-y-auto bg-primary p-6 text-white">
+    <div class="flex items-center justify-between">
+      <p class="font-display text-lg font-semibold">Main Menu</p>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="text-2xl leading-none">&times;</button>
+    </div>
+    <nav class="mt-8 flex flex-col gap-1 text-sm font-semibold">
+      <a href="#home" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Home</a>
+      <a href="#news" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">News &amp; Events</a>
+      <a href="#executives" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Executives</a>
+      <a href="#gallery" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Gallery</a>
+      <a href="#videos" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Videos</a>
+      <a href="#staff" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Staff</a>
+      <a href="#about" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">About Us</a>
+      <a href="#documents" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">C.B.A.</a>
+      <a href="#districts" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Districts</a>
+      <a href="#direction" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Direction</a>
+      <a href="#contact" class="rounded-thumb px-3 py-3 hover:bg-primary-dark">Contact Us</a>
+    </nav>
+  </div>
+
+  <script src="js/carousel.js?v=2"></script>
+  <script src="js/nav.js?v=4"></script>
+  <script src="js/videos.js?v=2"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.Carousel) {
+        new Carousel({
+          track: document.getElementById("gallery-track"),
+          prevBtn: document.getElementById("gallery-prev"),
+          nextBtn: document.getElementById("gallery-next"),
+          thumbs: Array.from(document.querySelectorAll("#gallery-thumbstrip .thumb")),
+        });
+        new Carousel({
+          track: document.getElementById("presidents-track"),
+          prevBtn: document.getElementById("presidents-prev"),
+          nextBtn: document.getElementById("presidents-next"),
+          autoplay: true,
+          interval: 5000,
+        });
+        new Carousel({
+          track: document.getElementById("news-track"),
+          prevBtn: document.getElementById("news-prev"),
+          nextBtn: document.getElementById("news-next"),
+        });
+        new Carousel({
+          track: document.getElementById("staff-track"),
+          prevBtn: document.getElementById("staff-prev"),
+          nextBtn: document.getElementById("staff-next"),
+          indicators: Array.from(document.querySelectorAll("#staff-indicators .indicator-dot")),
+          autoplay: true,
+          interval: 5000,
+        });
+      }
+
+      // Districts accordion
+      document.querySelectorAll("[data-accordion-trigger]").forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var panel = document.getElementById(trigger.getAttribute("aria-controls"));
+          var isOpen = trigger.getAttribute("aria-expanded") === "true";
+          trigger.setAttribute("aria-expanded", String(!isOpen));
+          panel.classList.toggle("hidden", isOpen);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

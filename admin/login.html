@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in - Website Admin</title>
+    <link rel="icon" href="../redesign/assets/images/brand/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+  </head>
+  <body class="login-body">
+    <div class="top-stripe" style="position:fixed;top:0;left:0;right:0;z-index:2"></div>
+
+    <div class="login-seascape" aria-hidden="true">
+      <video class="login-bg-video" autoplay loop muted playsinline preload="metadata" poster="../redesign/assets/images/hero/wallpaper.jpg">
+        <source src="../redesign/assets/video/video1.mp4" type="video/mp4">
+      </video>
+      <div class="login-bg-veil"></div>
+    </div>
+
+    <div class="login-wrap">
+      <div class="login-logo">
+        <img src="../redesign/assets/images/brand/logo.png" alt="Dockworkers Branch (Nigeria)" width="210" height="63">
+      </div>
+
+      <div class="login-card">
+        <h1 id="login-title">Admin sign in</h1>
+        <p id="login-subtitle">Enter the admin password to manage news, pictures and videos.</p>
+
+        <div id="message" class="toast" hidden></div>
+
+        <form id="login-form">
+          <div class="field">
+            <label for="password" id="password-label">Password</label>
+            <input type="password" id="password" autocomplete="current-password" required>
+            <div class="hint" id="password-hint" hidden>Use at least 6 characters.</div>
+          </div>
+
+          <div class="field" id="confirm-field" hidden>
+            <label for="confirm">Confirm password</label>
+            <input type="password" id="confirm" autocomplete="new-password">
+          </div>
+
+          <button type="submit" class="btn primary block" id="submit-button">Sign in</button>
+        </form>
+
+        <div class="login-foot"><a href="../index.html">Back to website</a></div>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>

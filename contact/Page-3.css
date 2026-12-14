@@ -1,0 +1,207 @@
+.u-section-1 {
+  background-image: none;
+}
+
+.u-section-1 .u-sheet-1 {
+  min-height: 714px;
+}
+
+.u-section-1 .u-layout-wrap-1 {
+  margin: 52px auto 52px 0;
+}
+
+.u-section-1 .u-layout-cell-1 {
+  min-height: 610px;
+}
+
+.u-section-1 .u-container-layout-1 {
+  padding: 30px 17px;
+}
+
+.u-section-1 .u-text-1 {
+  font-weight: 700;
+  margin: 12px 0 0 26px;
+}
+
+.u-section-1 .u-line-1 {
+  width: 100px;
+  height: 6px;
+  margin: 26px auto 0 26px;
+}
+
+.u-section-1 .u-form-1 {
+  height: 309px;
+  margin: 38px 6px 0 20px;
+}
+
+.u-section-1 .u-btn-1 {
+  border-style: solid;
+  background-image: none;
+  letter-spacing: 2px;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.u-section-1 .u-image-1 {
+  min-height: 610px;
+  background-image: linear-gradient(0deg, rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("images/IMG-20210921-WA0027.jpg");
+  background-position: 50% 50%;
+}
+
+.u-section-1 .u-container-layout-2 {
+  padding: 30px;
+}
+
+.u-section-1 .u-group-1 {
+  width: 383px;
+  min-height: 503px;
+  margin: 0 auto;
+}
+
+.u-section-1 .u-container-layout-3 {
+  padding: 30px;
+}
+
+.u-section-1 .u-text-2 {
+  font-weight: 700;
+  margin: 62px 0 0;
+}
+
+.u-section-1 .u-text-3 {
+  margin: 20px 0 0;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 100px;
+  }
+
+  .u-section-1 .u-layout-wrap-1 {
+    margin-right: initial;
+    margin-left: initial;
+  }
+
+  .u-section-1 .u-layout-cell-1 {
+    min-height: 503px;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-form-1 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-image-1 {
+    min-height: 503px;
+  }
+
+  .u-section-1 .u-group-1 {
+    min-height: 414px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-layout-cell-1 {
+    min-height: 100px;
+  }
+
+  .u-section-1 .u-image-1 {
+    min-height: 385px;
+  }
+
+  .u-section-1 .u-group-1 {
+    width: 300px;
+    min-height: 317px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-container-layout-1 {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .u-section-1 .u-image-1 {
+    min-height: 578px;
+  }
+
+  .u-section-1 .u-container-layout-2 {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .u-section-1 .u-group-1 {
+    min-height: 238px;
+  }
+
+  .u-section-1 .u-container-layout-3 {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-image-1 {
+    min-height: 364px;
+  }
+
+  .u-section-1 .u-group-1 {
+    min-height: 150px;
+  }
+}
+
+/* Keep the existing contact picture at its original 692x443 proportions. */
+.u-section-1 .u-image-1 {
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 692 / 443;
+  align-self: center;
+}
+
+.u-section-1 .u-group-1 {
+  min-height: 0;
+  width: 86%;
+}
+
+.u-section-1 .u-container-layout-3 {
+  padding: 14px 18px;
+}
+
+.u-section-1 .u-text-2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.u-section-1 .u-text-3 {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Embedded on other pages: the parent page supplies the matching heading. */
+html.dw-contact-embedded .u-section-1 .u-sheet-1 {
+  min-height: 0;
+}
+
+html.dw-contact-embedded .u-section-1 .u-layout-wrap-1 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+html.dw-contact-embedded .u-section-1 .u-text-1,
+html.dw-contact-embedded .u-section-1 .u-line-1 {
+  display: none;
+}
+
+html.dw-contact-embedded .u-section-1 .u-container-layout-1 {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+html.dw-contact-embedded .u-section-1 .u-form-1 {
+  margin-top: 0;
+}

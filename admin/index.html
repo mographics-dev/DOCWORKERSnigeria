@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Website Admin - Dockworkers Branch (Nigeria)</title>
+    <link rel="icon" href="../redesign/assets/images/brand/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+  </head>
+  <body>
+    <div class="top-stripe"></div>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="brand-logo" href="../index.html" target="_blank" rel="noopener" aria-label="Dockworkers Branch (Nigeria)">
+          <img src="../redesign/assets/images/brand/logo.png" alt="Dockworkers Branch (Nigeria)" width="200" height="60">
+        </a>
+
+        <div class="header-actions">
+          <span class="header-label">Website Admin · <strong>Dockworkers Branch (Nigeria)</strong></span>
+          <a class="btn small" href="../index.html" target="_blank" rel="noopener">View website</a>
+          <a class="btn small" href="../news.html" target="_blank" rel="noopener">All news</a>
+          <button type="button" id="change-password" class="btn small">Change password</button>
+          <button type="button" id="sign-out" class="btn small danger">Sign out</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="admin-nav" aria-label="Admin sections">
+      <div class="admin-nav-inner">
+        <button type="button" class="tab active" data-tab="news">News</button>
+        <button type="button" class="tab" data-tab="videos">Videos</button>
+        <button type="button" class="tab" data-tab="pictures">Pictures</button>
+      </div>
+    </nav>
+
+    <main class="main">
+      <div class="page-head">
+        <div>
+          <h1 id="page-title">News &amp; Events</h1>
+          <p>Manage the news, pictures and videos shown on the website.</p>
+        </div>
+      </div>
+
+      <section id="panel-news">
+        <div class="panel-head">
+          <div>
+            <h2>News articles</h2>
+          </div>
+          <button type="button" id="add-news" class="btn red">Add news</button>
+        </div>
+
+        <form id="news-form" class="form-card" hidden>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="title">Title</label>
+              <input type="text" id="title" required placeholder="News headline">
+            </div>
+
+            <div class="field">
+              <label for="date">Date shown on the website</label>
+              <input type="text" id="date" placeholder="February 25, 2021">
+            </div>
+
+            <div class="field">
+              <label class="check" for="featured"><input type="checkbox" id="featured"> Show on homepage carousel</label>
+            </div>
+
+            <div class="field full">
+              <label for="image">Picture</label>
+              <div class="image-picker">
+                <div id="image-preview" class="image-preview"></div>
+                <select id="image"></select>
+              </div>
+              <div class="inline-upload">
+                <input type="file" id="inline-file" accept="image/*">
+                <button type="button" id="inline-upload" class="btn small">Upload picture</button>
+              </div>
+            </div>
+
+            <div class="field full">
+              <label for="excerpt">Short summary (optional)</label>
+              <textarea id="excerpt" rows="2"></textarea>
+            </div>
+
+            <div class="field full">
+              <label for="body">Article</label>
+              <textarea id="body" rows="9" placeholder="Write the news article here. Leave a blank line between paragraphs."></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Save news</button>
+            <button type="button" id="cancel-form" class="btn">Cancel</button>
+          </div>
+        </form>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Picture</th>
+                  <th>Title</th>
+                  <th>Date</th>
+                  <th>Homepage</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="news-rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-videos" hidden>
+        <div class="panel-head">
+          <div>
+            <h2>Website videos</h2>
+            <p>Add or delete videos in the homepage video carousel.</p>
+          </div>
+          <button type="button" id="add-video" class="btn red">Add video</button>
+        </div>
+
+        <form id="video-form" class="form-card" hidden>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="video-title">Video title</label>
+              <input type="text" id="video-title" required placeholder="Video title shown on the website">
+            </div>
+
+            <div class="field full">
+              <label for="video-url">YouTube link or video ID</label>
+              <input type="text" id="video-url" required placeholder="https://www.youtube.com/watch?v=VIDEO_ID">
+              <div class="hint">Paste a YouTube link, youtu.be link, or the 11-character video ID.</div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Add video</button>
+            <button type="button" id="cancel-video-form" class="btn">Cancel</button>
+          </div>
+        </form>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Thumbnail</th>
+                  <th>Title</th>
+                  <th>Video ID</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="video-rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-pictures" hidden>
+        <div class="panel-head">
+          <div>
+            <h2>Picture library</h2>
+            <p>Upload and delete images stored in <code>news/images</code>.</p>
+          </div>
+        </div>
+
+        <form id="upload-form" class="upload-card">
+          <input type="file" id="upload-file" accept="image/*" required>
+          <button type="submit" class="btn primary">Upload picture</button>
+        </form>
+
+        <div id="picture-grid" class="picture-grid"></div>
+      </section>
+    </main>
+
+    <div id="password-modal" class="modal" hidden>
+      <div class="modal-backdrop" data-close-password></div>
+      <form id="password-form" class="modal-card">
+        <h2>Change password</h2>
+        <p>Update the password used to sign in to this portal.</p>
+        <div class="form-grid">
+          <div class="field full">
+            <label for="current-password">Current password</label>
+            <input type="password" id="current-password" autocomplete="current-password" required>
+          </div>
+          <div class="field full">
+            <label for="new-password">New password</label>
+            <input type="password" id="new-password" autocomplete="new-password" required>
+            <div class="hint">At least 6 characters.</div>
+          </div>
+          <div class="field full">
+            <label for="new-confirm">Confirm new password</label>
+            <input type="password" id="new-confirm" autocomplete="new-password" required>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Update password</button>
+          <button type="button" id="cancel-password" class="btn">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="message" class="toast" hidden></div>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

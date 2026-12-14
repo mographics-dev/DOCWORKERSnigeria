@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "news-1",
+      "title": "NPA Begins Payment of Disengaged Dockworkers Benefits",
+      "date": "February 25, 2021",
+      "isoDate": "2021-02-24",
+      "image": "news/images/news1.jpg",
+      "excerpt": "The Management of the Nigerian Ports Authority (NPA) commences the payment of benefits for disengaged 2015 Dockworkers under the aegis of Tally Clerks and Onboard Security Men at t",
+      "body": "The Management of the Nigerian Ports Authority (NPA) commences the payment of benefits for disengaged 2015 Dockworkers under the aegis of Tally Clerks and Onboard Security Men at the Authority’s Ultra-Modern Sports Centre, in Surulere, Lagos, while the other Port locations would follow accordingly",
+      "featured": true,
+      "createdAt": "2021-02-24T00:00:00.000Z",
+      "updatedAt": "2021-02-24T00:00:00.000Z"
+    },
+    {
+      "id": "news-2",
+      "title": "Maritime Workers Union of Nigeria speak to NPA for dock workers",
+      "date": "February 25, 2021",
+      "isoDate": "2021-02-24",
+      "image": "news/images/news2.png",
+      "excerpt": "Adewale Adeyanju, the President General, Maritime Workers Union of Nigeria (MWUN), in reaction to the commissioning of the new labor call house in Delta port, Warri. The commission",
+      "body": "Adewale Adeyanju, the President General, Maritime Workers Union of Nigeria (MWUN), in reaction to the commissioning of the new labor call house in Delta port, Warri. The commissioning was done by Hadiza Bala Usman, the Managing Director of Nigerian Ports Authority (NPA). While speaking to journalists, Adewale Adeyanju urged the Nigerian Ports Authority to look into the situation with dockworkers who have been disallowed from working at private jetties.\n\n Adenyaju is of the opinion that in addition to the National Inland Waterways Authority (NIWA) and the Nigerian Maritime Administration and Safety Agency (NIMASA), who are authorized to license and monitor private jetties in Nigeria, the Nigerian Ports Authority should keep a keen eye on the private jetty operators. To which effect he said, “we are requesting that activities of the private jetties be looked into with a view to providing for the participation of dockworkers in private jetty operations.”\n \n He insists that private owners have deliberately closed the jetties to dockworkers and in the process, denied them work.\n \n Maritime Workers Union of Nigeria’s President General, Adewale Adenyanju, commended the efforts of both the Nigerian Ports Authority and terminal operators regarding the commissioning of the new labor call house at Delta ports and expressed his desire for the project to be replicated at all the ports situated in Nigeria.\n \n He pointed out that the fact that dockworkers were not engaged at the private jetties; private owners could take advantage and use them as a means of shipping illegal items in and out of the country. This is reasoning enough for reinforcement of security at private jetties operating in Nigeria.",
+      "featured": true,
+      "createdAt": "2021-02-24T00:00:00.000Z",
+      "updatedAt": "2021-02-24T00:00:00.000Z"
+    },
+    {
+      "id": "news-3",
+      "title": "Dockworkers pledge to sustain industrial peace in ports",
+      "date": "February 25, 2021",
+      "isoDate": "2021-02-24",
+      "image": "news/images/news3.png",
+      "excerpt": "Members of the Maritime Workers Union of Nigeria (MWUN), popularly called ‘dockworkers’ Tin Can Island Port branch, Lagos, has promised to ensure that peace reigns in the industry.",
+      "body": "Members of the Maritime Workers Union of Nigeria (MWUN), popularly called ‘dockworkers’ Tin Can Island Port branch, Lagos, has promised to ensure that peace reigns in the industry.\n\n They said industry unrest would not arise ahead of the forthcoming union’s election.\n \n The dockworkers under Tin Can Island Port District 1 gave the assurance while briefing newsmen on the union election scheduled to hold in March.\n \n Chairman in charge of District 1, Tin Can Island Port, Comrade Sharafadeen Oguntoyinbo, said that past elections were marred by some crises, which often disrupted port operations, but assured that the 2021 election would be peaceful.\n \n Oguntoyibo noted that Tin Can Island had recorded pockets of violence during election processes, but added that maritime operations would not be hampered due to structures put in place by the present leadership of the union, in collaboration with the district and units.\n \n “You will agree with me that during this period of elections in the past, there used to be some level of anxiety and distraction because of interests.\n \n “But since the election that brought in the present President-General, Comrade Adewale Adeyanju, there has been peace in all the seaports and that is what we all have agreed to sustain.\n \n “We the grass-root dockworkers have agreed among ourselves to ensure that peace and harmony reign in the system and that is why we all agreed to protect the port from any form of unrest.\n \n “The seaports are the gateway to the nation’s economy, therefore we must not encourage any form of violence during elections as it were in the past.\n \n The dockworker reiterated that the maritime union would continue to ensure industrial peace and tranquility despite the election for the overall interest of the economy.\n \n A cross-section of the unit chairmen also reaffirmed that issues of hooliganism and violence during elections were a thing of the past.",
+      "featured": true,
+      "createdAt": "2021-02-24T00:00:00.000Z",
+      "updatedAt": "2021-02-24T00:00:00.000Z"
+    },
+    {
+      "id": "news-4",
+      "title": "Disengaged Dockworkers tells INTELS to pay their benefits",
+      "date": "November 2, 2021",
+      "isoDate": "2021-11-01",
+      "image": "news/images/news4.jpeg",
+      "excerpt": "by Victor, Ahiuma-Young on the 2nd of November, 2021.",
+      "body": "by Victor, Ahiuma-Young on the 2nd of November, 2021.",
+      "featured": false,
+      "createdAt": "2021-11-01T00:00:00.000Z",
+      "updatedAt": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "id": "news-5",
+      "title": "Comrade Tajudeen Ohize inaugurates new OMT unit",
+      "date": "November 2, 2021",
+      "isoDate": "2021-11-01",
+      "image": "news/images/news5.jpeg",
+      "excerpt": "The national president of Dockworkers Branch of maritime workers Union, Comrade Tajudeen Ohize inaugurates the ONNE multipurpose terminal (OMT) Unit at ONNE portharcout.",
+      "body": "The national president of Dockworkers Branch of maritime workers Union, Comrade Tajudeen Ohize inaugurates the ONNE multipurpose terminal (OMT) Unit at ONNE portharcout.",
+      "featured": false,
+      "createdAt": "2021-11-01T00:00:00.000Z",
+      "updatedAt": "2021-11-01T00:00:00.000Z"
+    },
+    {
+      "id": "news-6",
+      "title": "Union Kicks as NDLEA detains 17 Dockworkers.",
+      "date": "November 11, 2021",
+      "isoDate": "2021-11-10",
+      "image": "news/images/news6.jpg",
+      "excerpt": "Maritime Workers union of Nigeria kicks against the incessant arrest of it's members by NDLEA.",
+      "body": "Maritime Workers union of Nigeria kicks against the incessant arrest of it's members by NDLEA.\n VANGUARD page 10.",
+      "featured": true,
+      "createdAt": "2021-11-10T00:00:00.000Z",
+      "updatedAt": "2021-11-10T00:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# SITE DOWN — added to take dockworkersnigeria.org.ng offline.
+# To bring the site back up: delete this file (and down.php) on the server. Nothing else changes.
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteCond %{REQUEST_URI} !^/down\.php$
+RewriteRule ^ /down.php [L]

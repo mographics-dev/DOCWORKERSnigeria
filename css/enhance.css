@@ -1,0 +1,670 @@
+/* Shared polish layer.
+   Uses only the site's existing brand values:
+   #026bb7 primary, #014e87 primary-dark, #31bcea accent, #f8f9fa surface.
+   No images, names, copy, or background media are changed here. */
+
+:root {
+  --dw-primary: #026bb7;
+  --dw-primary-dark: #014e87;
+  --dw-accent: #31bcea;
+  --dw-surface: #f8f9fa;
+}
+
+.site-header__top {
+  min-height: 64px;
+}
+
+.site-header__logo img {
+  display: block;
+  width: 210px;
+  height: auto;
+}
+
+.site-header__search {
+  width: 100%;
+  max-width: 472px;
+  height: 45px;
+  align-items: center;
+  border: 1px solid #65bfd0;
+  color: #438bb8;
+}
+
+.site-header__search input {
+  width: 100%;
+  height: 100%;
+  padding: 0 24px;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+}
+
+.site-header__search input::placeholder {
+  color: #7aaec1;
+  opacity: 1;
+}
+
+.site-header__search button {
+  display: grid;
+  width: 48px;
+  height: 100%;
+  flex: none;
+  place-items: center;
+  color: #6bb9ca;
+}
+
+.site-header__search svg {
+  width: 18px;
+  height: 18px;
+}
+
+.site-header__links {
+  align-items: center;
+  gap: 30px;
+  white-space: nowrap;
+}
+
+.site-header__links a {
+  color: #2672bd;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.site-header__links a:hover {
+  color: var(--dw-primary-dark);
+}
+
+.site-header__mobile {
+  color: var(--dw-primary);
+}
+
+.site-header__mobile button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+}
+
+.site-header__mobile button:first-child svg {
+  width: 20px;
+  height: 20px;
+}
+
+.site-header__mobile button:last-child {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.site-primary-nav {
+  background:
+    linear-gradient(110deg, transparent 0 42%, rgba(255, 255, 255, .035) 42% 52%, transparent 52%),
+    linear-gradient(100deg, #0879b8, #086eae);
+}
+
+.site-primary-nav__inner {
+  min-height: 65px;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  align-items: stretch;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.site-primary-nav__inner > a,
+.site-primary-nav__inner > div {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 6px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  transition: color .15s ease;
+}
+
+.site-primary-nav__inner > a:hover,
+.site-primary-nav__inner > div > button:hover {
+  color: var(--dw-accent);
+}
+
+.site-primary-nav__inner > div > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .site-header__top {
+    display: grid;
+    grid-template-columns: minmax(180px, 260px) minmax(220px, 472px) auto;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 8px clamp(24px, 3.75vw, 48px);
+  }
+
+  .site-header__search,
+  .site-header__links {
+    display: flex;
+  }
+
+  .site-header__mobile {
+    display: none;
+  }
+
+  .site-primary-nav {
+    display: block;
+  }
+}
+
+@media (max-width: 1023px) {
+  .site-header__top {
+    padding: 8px 16px;
+  }
+
+  .site-header__logo img {
+    width: min(210px, 55vw);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  overflow-x: clip;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--dw-accent);
+  color: #fff;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--dw-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Contact image: keep the existing picture at its true 692x443 proportions. */
+#contact .dw-contact-media {
+  aspect-ratio: 692 / 443;
+}
+
+#contact .dw-contact-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Carousels: hide the scroll slider bars; navigate with the < / > buttons only. */
+.carousel-track,
+.thumbstrip,
+.dw-thumbstrip {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.carousel-track::-webkit-scrollbar,
+.thumbstrip::-webkit-scrollbar,
+.dw-thumbstrip::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* Reading progress */
+.dw-progress {
+  position: fixed;
+  inset: 0 auto auto 0;
+  height: 3px;
+  width: 0;
+  background: var(--dw-accent);
+  z-index: 9999;
+  transition: width 0.1s linear;
+}
+
+/* Back to top */
+.dw-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--dw-primary);
+  color: #fff;
+  font-size: 22px;
+  line-height: 44px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(2, 107, 183, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease,
+    background-color 0.25s ease;
+  z-index: 9998;
+}
+
+.dw-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dw-to-top:hover {
+  background: var(--dw-primary-dark);
+}
+
+/* Scroll reveal (homepage only) */
+.dw-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.dw-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Subtle lift for existing cards on inner pages */
+.dw-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dw-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(2, 107, 183, 0.18);
+}
+
+/* Lightbox for gallery photos */
+.dw-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.9);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.dw-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dw-lightbox img {
+  max-width: 95vw;
+  max-height: 90vh;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.dw-lightbox button {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--dw-primary);
+  color: #fff;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.dw-form-note {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dw-primary-dark);
+}
+
+/* Public news headings live in the page content, clearly below the header. */
+.dw-page-intro {
+  padding: 44px 20px 40px;
+  border-bottom: 1px solid #e6ecf1;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(13, 108, 181, .05);
+  text-align: center;
+}
+
+.dw-page-intro-inner,
+.dw-page-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.dw-page-intro h1,
+.dw-page-intro h2 {
+  margin: 0;
+  color: var(--dw-primary-dark);
+  font-size: 32px;
+  line-height: 1.15;
+}
+
+.dw-page-intro p {
+  margin: 10px 0 0;
+  color: #5b6b7a;
+  font-size: 15px;
+}
+
+.dw-page-rule {
+  width: 78px;
+  height: 4px;
+  margin: 16px auto 0;
+  border-radius: 999px;
+  background: var(--dw-accent);
+}
+
+.dw-page-main {
+  padding: 40px 20px 64px;
+}
+
+/* Embedded site sections keep their own content, but sit cleanly in the page. */
+.dw-embed-shell {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(13, 108, 181, .08);
+}
+
+.dw-embed-frame {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: #fff;
+}
+
+/* News article layout: selected story scrolls, latest news stays in place */
+.dw-news-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: start;
+  gap: 32px;
+}
+
+.dw-news-article {
+  padding: 24px;
+  border: 1px solid #e6ecf1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.dw-news-image {
+  width: 100%;
+  height: auto;
+  max-height: 480px;
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  background: #eef3f7;
+}
+
+.dw-news-body {
+  color: #374151;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.dw-news-body p {
+  margin: 0 0 18px;
+}
+
+.dw-news-latest {
+  position: sticky;
+  top: 84px;
+  max-height: calc(100vh - 104px);
+  overflow-y: auto;
+  padding: 20px;
+  border: 1px solid #e6ecf1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.dw-news-latest h2 {
+  margin: 0 0 8px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--dw-accent);
+  color: var(--dw-primary-dark);
+  font-size: 18px;
+}
+
+.dw-news-latest a {
+  display: block;
+  padding: 11px 0;
+  border-bottom: 1px solid #e6ecf1;
+  color: var(--dw-primary-dark);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.dw-news-latest a:hover {
+  color: var(--dw-primary);
+}
+
+.dw-news-latest .dw-news-all {
+  margin-top: 14px;
+  border-bottom: 0;
+  color: var(--dw-primary);
+}
+
+/* All news: clean three-column cards */
+.dw-news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dw-news-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e6ecf1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.dw-news-card-media {
+  display: block;
+  height: 210px;
+  overflow: hidden;
+  background: #eef3f7;
+}
+
+.dw-news-card-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.dw-news-card:hover .dw-news-card-media img {
+  transform: scale(1.04);
+}
+
+.dw-news-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 18px;
+}
+
+.dw-news-card-date {
+  margin: 0 0 8px;
+  color: var(--dw-accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dw-news-card-title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.dw-news-card-title a {
+  color: #1f2937;
+}
+
+.dw-news-card-title a:hover {
+  color: var(--dw-primary);
+}
+
+.dw-news-card-excerpt {
+  margin: 10px 0 16px;
+  color: #5b6b7a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dw-news-card-link {
+  margin-top: auto;
+  color: var(--dw-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Tablets: give article text room and use two news columns before stacking. */
+@media (max-width: 1023px) {
+  .dw-news-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .dw-news-latest {
+    position: static;
+    max-height: none;
+  }
+  .dw-news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 759px) {
+  .dw-news-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .dw-news-latest {
+    position: static;
+    max-height: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .dw-page-intro {
+    padding: 32px 16px 28px;
+  }
+  .dw-page-intro h1,
+  .dw-page-intro h2 {
+    font-size: 28px;
+  }
+  .dw-page-main {
+    padding: 28px 16px 48px;
+  }
+  .dw-news-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Phones: comfortable type for touch inputs and tighter reading widths. */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 16px;
+  }
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+  .dw-news-article {
+    padding: 18px;
+  }
+  .dw-news-body {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .dw-news-card-media {
+    height: 190px;
+  }
+  .dw-embed-shell {
+    border-radius: 10px;
+  }
+  .thumbstrip .thumb {
+    min-width: 124px;
+  }
+}
+
+/* Small phones: keep headings, cards and embedded sections from crowding. */
+@media (max-width: 420px) {
+  .dw-page-intro {
+    padding: 26px 14px 24px;
+  }
+  .dw-page-intro h1,
+  .dw-page-intro h2 {
+    font-size: 26px;
+  }
+  .dw-page-main {
+    padding: 22px 12px 40px;
+  }
+  .dw-news-card-media {
+    height: 175px;
+  }
+  .dw-news-card-content {
+    padding: 16px;
+  }
+  .dw-news-card-title {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .dw-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .dw-progress,
+  .dw-to-top,
+  .dw-lift,
+  .dw-lightbox {
+    transition: none;
+  }
+}
